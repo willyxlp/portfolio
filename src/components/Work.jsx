@@ -37,7 +37,7 @@ function Venture({ v, ui, index }) {
           aria-controls={panelId}
           className="mt-4 inline-flex min-h-11 items-center gap-1.5 text-[15px] font-medium text-muted transition-colors hover:text-accent"
         >
-          {open ? ui.hideDetails : ui.showDetails}
+          {open ? ui.hideDetails : v.ended ? ui.showDetails : ui.showDetailsOngoing}
           <ChevronDown aria-hidden="true" className={`size-4 transition-transform duration-300 ${open ? 'rotate-180' : ''}`} />
         </button>
 
@@ -55,8 +55,12 @@ function Venture({ v, ui, index }) {
                 </li>
               ))}
             </ul>
-            <p className="mt-5 text-sm font-medium text-accent">{ui.whyEnded}</p>
-            <p className="mt-1 pb-2 text-[15.5px]">{v.ended}</p>
+            {v.ended && (
+              <>
+                <p className="mt-5 text-sm font-medium text-accent">{ui.whyEnded}</p>
+                <p className="mt-1 pb-2 text-[15.5px]">{v.ended}</p>
+              </>
+            )}
           </div>
         </div>
 

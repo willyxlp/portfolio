@@ -64,7 +64,8 @@ const en = {
     stageCurrent: 'current stage',
     stageNext: 'upcoming',
     alsoBuilding: 'Also building',
-    pastVentures: 'Past ventures',
+    pastVentures: 'Ventures & experience',
+    showDetailsOngoing: 'What I do',
     tookFromIt: 'What I took from it',
     showDetails: 'What I did, and why it ended',
     hideDetails: 'Hide details',
@@ -161,6 +162,7 @@ const en = {
         label: 'Venture, early stage',
         summary:
           "Exploring how AI and automation can help businesses in Angola. I'm researching the local market and testing a first commercial model: digital products sold through creator partnerships and affiliates.",
+        note: 'It has also taught me how agentic AI, LLMs and generative AI work, and how they fit into businesses and industries, in Angola and beyond.',
         tags: ['Market research', 'Digital products', 'AI & automation'],
       },
     ],
@@ -168,8 +170,26 @@ const en = {
   work: {
     label: 'Projects & experiences',
     title: "What I've *built* so far",
-    intro: 'Ventures I started and ran myself, and the coursework behind my technical skills.',
+    intro: 'My ventures and work experience, and the coursework behind my technical skills.',
     ventures: [
+      {
+        id: 'training',
+        name: 'Personal Training',
+        role: 'Personal trainer (freelance)',
+        period: 'Ongoing',
+        summary:
+          'I work as a personal trainer and currently coach three clients. Each one gets a personalised workout plan and meal plan, adjusted throughout the process so they reach their goals.',
+        did: [
+          'Create personalised workout plans and meal plans for each client.',
+          'Track progress and adapt the plans throughout the process so clients keep moving toward their goals.',
+          'Manage training programmes and client check-ins in Hevy Coach.',
+          'Design plans and client materials in Canva.',
+          'Currently coaching three clients, who are reaching the goals they set.',
+        ],
+        learned:
+          'How to manage clients and work within a structured system: setting clear goals, following a consistent process for every client, and adapting based on their results.',
+        skills: ['Client management', 'Programme design', 'Meal planning', 'Hevy Coach', 'Canva'],
+      },
       {
         id: 'twelve',
         name: 'Twelve Music',
@@ -291,6 +311,7 @@ const en = {
         category: 'AI & automation',
         items: [
           { name: 'AI-assisted development (Claude Code)', where: 'Vida em Moz' },
+          { name: 'Agentic AI, LLMs & generative AI (concepts)', where: 'Angodev research' },
           { name: 'Speech recognition & translation', where: 'PoTranslation, exploring' },
         ],
       },
@@ -299,6 +320,7 @@ const en = {
         items: [
           { name: 'Sales & negotiation', where: 'StreamFlare' },
           { name: 'Team leadership', where: 'Twelve Music' },
+          { name: 'Client management (Hevy Coach)', where: 'Personal training, StreamFlare' },
           { name: 'Market research', where: 'Twelve Music, Angodev' },
           { name: 'Project coordination', where: 'StreamFlare, Twelve Music' },
           { name: 'E-commerce (Shopify, Stripe)', where: 'LoveLink, StreamFlare' },
@@ -308,7 +330,7 @@ const en = {
         category: 'Creative & digital media',
         items: [
           { name: 'Video editing (CapCut)', where: 'Twelve Music, QuotesJournal' },
-          { name: 'Design (Canva)', where: 'StreamFlare, QuotesJournal' },
+          { name: 'Design (Canva)', where: 'StreamFlare, QuotesJournal, personal training' },
           { name: 'Organic social growth', where: 'QuotesJournal' },
           { name: 'Paid ads & influencer marketing', where: 'Twelve Music' },
           { name: 'WordPress & SEO', where: 'QuotesJournal' },
@@ -344,7 +366,8 @@ const pt = {
     stageCurrent: 'fase atual',
     stageNext: 'por fazer',
     alsoBuilding: 'Também estou a construir',
-    pastVentures: 'Projetos anteriores',
+    pastVentures: 'Negócios e experiência',
+    showDetailsOngoing: 'O que faço',
     tookFromIt: 'O que aprendi',
     showDetails: 'O que fiz, e porque terminou',
     hideDetails: 'Esconder detalhes',
@@ -439,6 +462,7 @@ const pt = {
         label: 'Negócio, fase inicial',
         summary:
           'A explorar como a IA e a automação podem ajudar empresas em Angola. Estou a estudar o mercado local e a testar um primeiro modelo comercial: produtos digitais vendidos através de parcerias com criadores e afiliados.',
+        note: 'Também me ensinou como funcionam a IA agêntica, os LLMs e a IA generativa, e como se encaixam em negócios e indústrias, em Angola e não só.',
         tags: ['Estudo de mercado', 'Produtos digitais', 'IA e automação'],
       },
     ],
@@ -446,8 +470,26 @@ const pt = {
   work: {
     label: 'Projetos e experiências',
     title: 'O que *construí* até agora',
-    intro: 'Negócios que criei e geri, e o trabalho académico por trás das minhas competências técnicas.',
+    intro: 'Os meus negócios e experiência de trabalho, e o trabalho académico por trás das minhas competências técnicas.',
     ventures: [
+      {
+        id: 'training',
+        name: 'Personal Training',
+        role: 'Personal trainer (freelancer)',
+        period: 'Em curso',
+        summary:
+          'Trabalho como personal trainer e acompanho atualmente três clientes. Cada um recebe um plano de treino e um plano alimentar personalizados, ajustados ao longo do processo para alcançar os seus objetivos.',
+        did: [
+          'Crio planos de treino e planos alimentares personalizados para cada cliente.',
+          'Acompanho a evolução e adapto os planos ao longo do processo para que os clientes continuem a avançar para os seus objetivos.',
+          'Faço a gestão dos programas de treino e do acompanhamento dos clientes no Hevy Coach.',
+          'Desenho os planos e os materiais para os clientes no Canva.',
+          'Acompanho atualmente três clientes, que estão a alcançar os objetivos que definiram.',
+        ],
+        learned:
+          'Como gerir clientes e trabalhar dentro de um sistema estruturado: definir objetivos claros, seguir um processo consistente com cada cliente e adaptar com base nos resultados.',
+        skills: ['Gestão de clientes', 'Planeamento de treino', 'Planos alimentares', 'Hevy Coach', 'Canva'],
+      },
       {
         id: 'twelve',
         name: 'Twelve Music',
@@ -569,6 +611,7 @@ const pt = {
         category: 'IA e automação',
         items: [
           { name: 'Desenvolvimento assistido por IA (Claude Code)', where: 'Vida em Moz' },
+          { name: 'IA agêntica, LLMs e IA generativa (conceitos)', where: 'Pesquisa para a Angodev' },
           { name: 'Reconhecimento de voz e tradução', where: 'PoTranslation, em exploração' },
         ],
       },
@@ -577,6 +620,7 @@ const pt = {
         items: [
           { name: 'Vendas e negociação', where: 'StreamFlare' },
           { name: 'Liderança de equipas', where: 'Twelve Music' },
+          { name: 'Gestão de clientes (Hevy Coach)', where: 'Personal training, StreamFlare' },
           { name: 'Estudo de mercado', where: 'Twelve Music, Angodev' },
           { name: 'Coordenação de projetos', where: 'StreamFlare, Twelve Music' },
           { name: 'E-commerce (Shopify, Stripe)', where: 'LoveLink, StreamFlare' },
@@ -586,7 +630,7 @@ const pt = {
         category: 'Criativo e media digital',
         items: [
           { name: 'Edição de vídeo (CapCut)', where: 'Twelve Music, QuotesJournal' },
-          { name: 'Design (Canva)', where: 'StreamFlare, QuotesJournal' },
+          { name: 'Design (Canva)', where: 'StreamFlare, QuotesJournal, personal training' },
           { name: 'Crescimento orgânico nas redes sociais', where: 'QuotesJournal' },
           { name: 'Anúncios pagos e marketing de influência', where: 'Twelve Music' },
           { name: 'WordPress e SEO', where: 'QuotesJournal' },
